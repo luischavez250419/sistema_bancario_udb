@@ -12,3 +12,4 @@
 # Temporales
 *.class
 *.log
+/SistemaBancarioUDB_Web/target/
