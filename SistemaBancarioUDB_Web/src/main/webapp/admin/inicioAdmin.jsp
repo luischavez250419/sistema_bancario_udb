@@ -23,6 +23,12 @@
 
         <p>Has iniciado sesión como Administrador.</p>
         
+        <p><a href="${pageContext.request.contextPath}/admin/reportes.jsp"
+            class="btn btn-primary">
+            <i class="bi bi-file-earmark-bar-graph"></i>
+             Ver reportes bancarios
+            </a></p>
+        
         <form action="${pageContext.request.contextPath}/cerrar-sesion"
       method="POST">
 
