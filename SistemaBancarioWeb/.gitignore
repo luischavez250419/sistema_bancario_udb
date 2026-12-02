@@ -1,0 +1,7 @@
+target/
+build/
+dist/
+*.class
+*.log
+nbproject/private/
+src/main/resources/config_database/database.properties
