@@ -1,0 +1,22 @@
+CORRECCIONES DE INTEGRACION - SISTEMA BANCARIO UDB
+
+Cambios aplicados:
+1. Se limpiaron las tarjetas duplicadas y el aviso antiguo del panel del cajero.
+2. Se conserva el servlet /cajero/operaciones y sus vistas.
+3. Se corrigio la consulta de movimientos para incluir depositos (cuenta origen NULL)
+   y retiros (cuenta destino NULL), tanto en el historial global como en el del cliente.
+4. Se conservaron los servicios de negocio y sus validaciones originales.
+5. Se retiro la carpeta target del proyecto web para evitar desplegar clases compiladas
+   antiguas. NetBeans debe reconstruir el proyecto desde el codigo fuente.
+
+IMPORTANTE:
+- Abrir el proyecto Maven SistemaBancarioUDB_Web en NetBeans.
+- Ejecutar Clean and Build antes de iniciar Tomcat.
+- No copiar manualmente archivos de target de versiones anteriores.
+- Probar primero el acceso de cajero a /cajero/operaciones.
+- Despues probar depositos, retiros y transferencias con montos pequeños.
+- Confirmar cada cambio de saldo en MySQL Workbench.
+- No se modifico el esquema de la base de datos.
+
+La compilacion y las pruebas de ejecucion deben completarse en el entorno local
+con Tomcat 10.1 y la base de datos configurada.

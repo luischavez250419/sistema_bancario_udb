@@ -1,0 +1,35 @@
+SISTEMA BANCARIO UDB - INTEGRACION FASE 3
+========================================
+
+CAMBIOS APLICADOS EN ESTA COPIA
+- Se corrigio el nombre del atributo de sesion idcliente -> idCliente
+  en PortalClienteServlet, SaldoClienteServlet y MovimientosClienteServlet.
+- Se actualizaron los paneles de Administrador, Cajero y Cliente con
+  una interfaz visual uniforme y responsive.
+- El panel de Administrador enlaza a los Servlets existentes:
+  /admin/clientes, /admin/cuentas y /admin/reportes.
+- Se agrego assets/css/dashboard.css.
+- El script maestro ahora crea usuarios con los hashes temporales nuevos.
+  El usuario cliente se vincula al cliente 1 (activo y con cuentas).
+
+IMPORTANTE PARA TU BASE LOCAL YA EXISTENTE
+1. No ejecutes el script maestro completo sobre tu base actual.
+2. Ejecuta una sola vez el archivo ajuste_usuario_cliente_sistema_bancario.sql
+   que se entrega por separado, para que el usuario cliente se asocie al
+   cliente 1 y pueda probar cuentas y movimientos.
+3. Conserva tu respaldo SQL previo.
+
+CREDENCIALES TEMPORALES
+Se entrega un archivo separado credenciales_prueba_sistema_bancario.txt.
+Compartirlo solo con el equipo y cambiar estas contrasenas antes de cualquier
+despliegue real.
+
+LIMITACIONES PENDIENTES DE VALIDAR
+- El acceso de Administrador tiene rutas a clientes, cuentas y reportes.
+- El portal Cliente usa /portal-cliente y permite seleccionar cuenta para
+  consultar saldo y movimientos.
+- El panel Cajero tiene autenticacion, pero las rutas actuales de operaciones
+  estan restringidas al rol Cliente y requieren adaptar permisos antes de
+  habilitarlas para Cajero. No se muestran enlaces funcionales falsos.
+- No se pudo ejecutar una compilacion Maven en este entorno porque Maven no
+  esta instalado. Compilar y probar en NetBeans/Tomcat antes de entregar.

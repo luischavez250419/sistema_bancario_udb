@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--navy:#10233f;--blue:#1d4ed8;--cyan:#0ea5a4;--bg:#f3f6fb;--text:#172338;--muted:#64748b;--line:#e5eaf2;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}
+.topbar{background:var(--navy);color:white;padding:18px clamp(18px,4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:16px;box-shadow:0 4px 16px #10233f22}
+.brand{font-weight:800;letter-spacing:.2px;font-size:18px}.brand small{display:block;color:#b8c7dc;font-size:11px;font-weight:500;margin-top:4px}
+.userbox{display:flex;align-items:center;gap:12px;color:#e5edf8;font-size:13px}.avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#24466f;font-weight:800}
+main{width:min(1120px,92%);margin:38px auto}.eyebrow{color:var(--blue);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1.3px}
+h1{font-size:clamp(26px,4vw,36px);margin:8px 0}.lead{color:var(--muted);margin:0 0 28px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.tile{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px;text-decoration:none;color:inherit;box-shadow:0 8px 24px #10233f08;transition:.18s}
+.tile:hover{transform:translateY(-3px);border-color:#b8c9e8;box-shadow:0 14px 30px #10233f12}
+.tile .ico{width:42px;height:42px;border-radius:12px;background:#eaf1ff;color:var(--blue);display:grid;place-items:center;font-size:20px;margin-bottom:16px}
+.tile h2{font-size:16px;margin:0 0 8px}.tile p{font-size:13px;color:var(--muted);line-height:1.55;margin:0}
+.tile .arrow{display:block;color:var(--blue);font-size:12px;font-weight:700;margin-top:18px}
+.notice{margin-top:24px;padding:16px 18px;background:#eaf7f6;border:1px solid #ccebe7;border-radius:12px;color:#155e59;font-size:13px;line-height:1.55}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
+.btn{border:0;border-radius:9px;padding:11px 16px;font:600 13px Inter,Arial;cursor:pointer}.btn-logout{background:#fff;color:#334155;border:1px solid var(--line)}.btn-logout:hover{background:#f8fafc}
+@media(max-width:600px){.topbar{align-items:flex-start;flex-direction:column}.userbox{align-self:flex-end}.footer{align-items:flex-start;flex-direction:column}}

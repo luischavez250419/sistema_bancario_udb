@@ -1,8 +1,26 @@
-# Ignore Gradle project-specific cache directory
-.gradle
+# Archivos generados
+**/target/
+**/build/
+**/dist/
 
-# Ignore Gradle build output directory
-build
+# Configuraciones privadas
+**/nbproject/private/
+**/database.properties
+**/database.properties.txt
 
-# Ignore Kotlin plugin data
-.kotlin
+# Logs y temporales
+**/logs/
+*.log
+*.tmp
+*.bak
+
+# Respaldos y scripts SQL: revisar antes de publicarlos
+*.sql
+
+# Archivos compilados
+*.war
+*.class
+
+# IDE
+.idea/
+.vscode/
